@@ -1,0 +1,3702 @@
+[
+  {
+    "id": "CF-01",
+    "grade": "Grade A",
+    "loan_amount": 10000,
+    "fico_score": 750,
+    "dti": 12.5,
+    "annual_inc": 85000,
+    "lc_rate": 7.5,
+    "alt_rate": 6.2,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 6.8,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 5.7,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-01.\nFICO Score: 750, Debt-to-Income: 12.5%, Income: $85,000.\nOriginal LendingClub rate was 7.5% resulting in outcome 'Fully Paid'.\nUnder alternative rate 6.2% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 750 and DTI ratio of 12.5%, shifting interest rate from 7.5% to 6.2% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 750 and DTI ratio of 12.5%, shifting interest rate from 7.5% to 6.2% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 750 and DTI ratio of 12.5%, shifting interest rate from 7.5% to 6.2% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-02",
+    "grade": "Grade A",
+    "loan_amount": 15000,
+    "fico_score": 780,
+    "dti": 10.2,
+    "annual_inc": 110000,
+    "lc_rate": 6.9,
+    "alt_rate": 8.1,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 6.2,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 7.3,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-02.\nFICO Score: 780, Debt-to-Income: 10.2%, Income: $110,000.\nOriginal LendingClub rate was 6.9% resulting in outcome 'Fully Paid'.\nUnder alternative rate 8.1% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 780 and DTI ratio of 10.2%, shifting interest rate from 6.9% to 8.1% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 8.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 780 and DTI ratio of 10.2%, shifting interest rate from 6.9% to 8.1% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 8.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 780 and DTI ratio of 10.2%, shifting interest rate from 6.9% to 8.1% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 8.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-03",
+    "grade": "Grade B",
+    "loan_amount": 12000,
+    "fico_score": 710,
+    "dti": 18.4,
+    "annual_inc": 65000,
+    "lc_rate": 11.2,
+    "alt_rate": 13.5,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 9.8,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 11.8,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-03.\nFICO Score: 710, Debt-to-Income: 18.4%, Income: $65,000.\nOriginal LendingClub rate was 11.2% resulting in outcome 'Fully Paid'.\nUnder alternative rate 13.5% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 710 and DTI ratio of 18.4%, shifting interest rate from 11.2% to 13.5% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 13.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 710 and DTI ratio of 18.4%, shifting interest rate from 11.2% to 13.5% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 13.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 710 and DTI ratio of 18.4%, shifting interest rate from 11.2% to 13.5% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 13.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-04",
+    "grade": "Grade C",
+    "loan_amount": 20000,
+    "fico_score": 680,
+    "dti": 24.1,
+    "annual_inc": 58000,
+    "lc_rate": 14.9,
+    "alt_rate": 16.8,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -35.2,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -40.1,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-04.\nFICO Score: 680, Debt-to-Income: 24.1%, Income: $58,000.\nOriginal LendingClub rate was 14.9% resulting in outcome 'Charged Off'.\nUnder alternative rate 16.8% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 680 and DTI ratio of 24.1%, shifting interest rate from 14.9% to 16.8% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.8% interest rate.",
+          "pred_status": "Charged Off"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 680 and DTI ratio of 24.1%, shifting interest rate from 14.9% to 16.8% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 680 and DTI ratio of 24.1%, shifting interest rate from 14.9% to 16.8% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-05",
+    "grade": "Grade D",
+    "loan_amount": 25000,
+    "fico_score": 665,
+    "dti": 29.5,
+    "annual_inc": 52000,
+    "lc_rate": 18.5,
+    "alt_rate": 16.2,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -62.4,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -55.0,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-05.\nFICO Score: 665, Debt-to-Income: 29.5%, Income: $52,000.\nOriginal LendingClub rate was 18.5% resulting in outcome 'Charged Off'.\nUnder alternative rate 16.2% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 665 and DTI ratio of 29.5%, shifting interest rate from 18.5% to 16.2% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 665 and DTI ratio of 29.5%, shifting interest rate from 18.5% to 16.2% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 665 and DTI ratio of 29.5%, shifting interest rate from 18.5% to 16.2% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-06",
+    "grade": "Grade A",
+    "loan_amount": 8000,
+    "fico_score": 765,
+    "dti": 9.1,
+    "annual_inc": 92000,
+    "lc_rate": 6.5,
+    "alt_rate": 5.9,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 5.8,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 5.2,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-06.\nFICO Score: 765, Debt-to-Income: 9.1%, Income: $92,000.\nOriginal LendingClub rate was 6.5% resulting in outcome 'Fully Paid'.\nUnder alternative rate 5.9% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 765 and DTI ratio of 9.1%, shifting interest rate from 6.5% to 5.9% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 5.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 765 and DTI ratio of 9.1%, shifting interest rate from 6.5% to 5.9% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 5.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 765 and DTI ratio of 9.1%, shifting interest rate from 6.5% to 5.9% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 5.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-07",
+    "grade": "Grade B",
+    "loan_amount": 18000,
+    "fico_score": 725,
+    "dti": 15.8,
+    "annual_inc": 78000,
+    "lc_rate": 10.5,
+    "alt_rate": 9.2,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 9.1,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 8.0,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-07.\nFICO Score: 725, Debt-to-Income: 15.8%, Income: $78,000.\nOriginal LendingClub rate was 10.5% resulting in outcome 'Fully Paid'.\nUnder alternative rate 9.2% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 725 and DTI ratio of 15.8%, shifting interest rate from 10.5% to 9.2% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 725 and DTI ratio of 15.8%, shifting interest rate from 10.5% to 9.2% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 725 and DTI ratio of 15.8%, shifting interest rate from 10.5% to 9.2% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-08",
+    "grade": "Grade C",
+    "loan_amount": 14000,
+    "fico_score": 690,
+    "dti": 21.0,
+    "annual_inc": 61000,
+    "lc_rate": 13.8,
+    "alt_rate": 15.5,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 12.1,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 13.6,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-08.\nFICO Score: 690, Debt-to-Income: 21.0%, Income: $61,000.\nOriginal LendingClub rate was 13.8% resulting in outcome 'Fully Paid'.\nUnder alternative rate 15.5% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 690 and DTI ratio of 21.0%, shifting interest rate from 13.8% to 15.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 690 and DTI ratio of 21.0%, shifting interest rate from 13.8% to 15.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 690 and DTI ratio of 21.0%, shifting interest rate from 13.8% to 15.5% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-09",
+    "grade": "Grade D",
+    "loan_amount": 30000,
+    "fico_score": 670,
+    "dti": 27.8,
+    "annual_inc": 75000,
+    "lc_rate": 19.2,
+    "alt_rate": 21.5,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -28.5,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -33.2,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-09.\nFICO Score: 670, Debt-to-Income: 27.8%, Income: $75,000.\nOriginal LendingClub rate was 19.2% resulting in outcome 'Charged Off'.\nUnder alternative rate 21.5% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 670 and DTI ratio of 27.8%, shifting interest rate from 19.2% to 21.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 21.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 670 and DTI ratio of 27.8%, shifting interest rate from 19.2% to 21.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 21.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 670 and DTI ratio of 27.8%, shifting interest rate from 19.2% to 21.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 21.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-10",
+    "grade": "Grade E",
+    "loan_amount": 35000,
+    "fico_score": 660,
+    "dti": 32.4,
+    "annual_inc": 68000,
+    "lc_rate": 23.5,
+    "alt_rate": 20.1,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -75.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -68.0,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-10.\nFICO Score: 660, Debt-to-Income: 32.4%, Income: $68,000.\nOriginal LendingClub rate was 23.5% resulting in outcome 'Charged Off'.\nUnder alternative rate 20.1% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 660 and DTI ratio of 32.4%, shifting interest rate from 23.5% to 20.1% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.1% interest rate.",
+          "pred_status": "Charged Off"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 660 and DTI ratio of 32.4%, shifting interest rate from 23.5% to 20.1% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 660 and DTI ratio of 32.4%, shifting interest rate from 23.5% to 20.1% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-11",
+    "grade": "Grade A",
+    "loan_amount": 5000,
+    "fico_score": 800,
+    "dti": 8.0,
+    "annual_inc": 125000,
+    "lc_rate": 5.9,
+    "alt_rate": 5.0,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 5.2,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 4.4,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-11.\nFICO Score: 800, Debt-to-Income: 8.0%, Income: $125,000.\nOriginal LendingClub rate was 5.9% resulting in outcome 'Fully Paid'.\nUnder alternative rate 5.0% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 800 and DTI ratio of 8.0%, shifting interest rate from 5.9% to 5.0% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 5.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 800 and DTI ratio of 8.0%, shifting interest rate from 5.9% to 5.0% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 5.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 800 and DTI ratio of 8.0%, shifting interest rate from 5.9% to 5.0% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 5.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-12",
+    "grade": "Grade B",
+    "loan_amount": 16000,
+    "fico_score": 715,
+    "dti": 16.5,
+    "annual_inc": 82000,
+    "lc_rate": 9.9,
+    "alt_rate": 11.5,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 8.7,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 10.1,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-12.\nFICO Score: 715, Debt-to-Income: 16.5%, Income: $82,000.\nOriginal LendingClub rate was 9.9% resulting in outcome 'Fully Paid'.\nUnder alternative rate 11.5% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 715 and DTI ratio of 16.5%, shifting interest rate from 9.9% to 11.5% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 11.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 715 and DTI ratio of 16.5%, shifting interest rate from 9.9% to 11.5% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 11.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 715 and DTI ratio of 16.5%, shifting interest rate from 9.9% to 11.5% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 11.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-13",
+    "grade": "Grade C",
+    "loan_amount": 22000,
+    "fico_score": 695,
+    "dti": 22.3,
+    "annual_inc": 69000,
+    "lc_rate": 14.2,
+    "alt_rate": 12.8,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 12.5,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 11.2,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-13.\nFICO Score: 695, Debt-to-Income: 22.3%, Income: $69,000.\nOriginal LendingClub rate was 14.2% resulting in outcome 'Fully Paid'.\nUnder alternative rate 12.8% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 695 and DTI ratio of 22.3%, shifting interest rate from 14.2% to 12.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 695 and DTI ratio of 22.3%, shifting interest rate from 14.2% to 12.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 695 and DTI ratio of 22.3%, shifting interest rate from 14.2% to 12.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-14",
+    "grade": "Grade D",
+    "loan_amount": 28000,
+    "fico_score": 675,
+    "dti": 26.5,
+    "annual_inc": 64000,
+    "lc_rate": 17.8,
+    "alt_rate": 19.5,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -22.1,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -27.8,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-14.\nFICO Score: 675, Debt-to-Income: 26.5%, Income: $64,000.\nOriginal LendingClub rate was 17.8% resulting in outcome 'Charged Off'.\nUnder alternative rate 19.5% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 675 and DTI ratio of 26.5%, shifting interest rate from 17.8% to 19.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 19.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 675 and DTI ratio of 26.5%, shifting interest rate from 17.8% to 19.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 19.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 675 and DTI ratio of 26.5%, shifting interest rate from 17.8% to 19.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 19.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-15",
+    "grade": "Grade E",
+    "loan_amount": 32000,
+    "fico_score": 662,
+    "dti": 31.0,
+    "annual_inc": 71000,
+    "lc_rate": 24.1,
+    "alt_rate": 21.8,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -54.3,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -46.5,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-15.\nFICO Score: 662, Debt-to-Income: 31.0%, Income: $71,000.\nOriginal LendingClub rate was 24.1% resulting in outcome 'Charged Off'.\nUnder alternative rate 21.8% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 662 and DTI ratio of 31.0%, shifting interest rate from 24.1% to 21.8% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 21.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 662 and DTI ratio of 31.0%, shifting interest rate from 24.1% to 21.8% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 21.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 662 and DTI ratio of 31.0%, shifting interest rate from 24.1% to 21.8% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 21.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-16",
+    "grade": "Grade A",
+    "loan_amount": 12000,
+    "fico_score": 770,
+    "dti": 11.4,
+    "annual_inc": 98000,
+    "lc_rate": 7.2,
+    "alt_rate": 6.5,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 6.5,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 5.8,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-16.\nFICO Score: 770, Debt-to-Income: 11.4%, Income: $98,000.\nOriginal LendingClub rate was 7.2% resulting in outcome 'Fully Paid'.\nUnder alternative rate 6.5% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 770 and DTI ratio of 11.4%, shifting interest rate from 7.2% to 6.5% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 770 and DTI ratio of 11.4%, shifting interest rate from 7.2% to 6.5% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 770 and DTI ratio of 11.4%, shifting interest rate from 7.2% to 6.5% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-17",
+    "grade": "Grade B",
+    "loan_amount": 14000,
+    "fico_score": 730,
+    "dti": 14.2,
+    "annual_inc": 88000,
+    "lc_rate": 10.1,
+    "alt_rate": 11.8,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 8.9,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 10.4,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-17.\nFICO Score: 730, Debt-to-Income: 14.2%, Income: $88,000.\nOriginal LendingClub rate was 10.1% resulting in outcome 'Fully Paid'.\nUnder alternative rate 11.8% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 730 and DTI ratio of 14.2%, shifting interest rate from 10.1% to 11.8% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 11.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 730 and DTI ratio of 14.2%, shifting interest rate from 10.1% to 11.8% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 11.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 730 and DTI ratio of 14.2%, shifting interest rate from 10.1% to 11.8% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 11.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-18",
+    "grade": "Grade C",
+    "loan_amount": 19000,
+    "fico_score": 688,
+    "dti": 23.5,
+    "annual_inc": 62000,
+    "lc_rate": 15.1,
+    "alt_rate": 17.2,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -31.4,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -36.8,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-18.\nFICO Score: 688, Debt-to-Income: 23.5%, Income: $62,000.\nOriginal LendingClub rate was 15.1% resulting in outcome 'Charged Off'.\nUnder alternative rate 17.2% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 688 and DTI ratio of 23.5%, shifting interest rate from 15.1% to 17.2% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 17.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 688 and DTI ratio of 23.5%, shifting interest rate from 15.1% to 17.2% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 17.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 688 and DTI ratio of 23.5%, shifting interest rate from 15.1% to 17.2% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 17.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-19",
+    "grade": "Grade D",
+    "loan_amount": 24000,
+    "fico_score": 668,
+    "dti": 28.4,
+    "annual_inc": 59000,
+    "lc_rate": 18.9,
+    "alt_rate": 16.5,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -58.2,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -50.1,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-19.\nFICO Score: 668, Debt-to-Income: 28.4%, Income: $59,000.\nOriginal LendingClub rate was 18.9% resulting in outcome 'Charged Off'.\nUnder alternative rate 16.5% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 668 and DTI ratio of 28.4%, shifting interest rate from 18.9% to 16.5% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 668 and DTI ratio of 28.4%, shifting interest rate from 18.9% to 16.5% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 668 and DTI ratio of 28.4%, shifting interest rate from 18.9% to 16.5% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-20",
+    "grade": "Grade E",
+    "loan_amount": 30000,
+    "fico_score": 665,
+    "dti": 30.5,
+    "annual_inc": 76000,
+    "lc_rate": 22.8,
+    "alt_rate": 24.5,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -39.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -44.2,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-20.\nFICO Score: 665, Debt-to-Income: 30.5%, Income: $76,000.\nOriginal LendingClub rate was 22.8% resulting in outcome 'Charged Off'.\nUnder alternative rate 24.5% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 665 and DTI ratio of 30.5%, shifting interest rate from 22.8% to 24.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 24.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 665 and DTI ratio of 30.5%, shifting interest rate from 22.8% to 24.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 24.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 665 and DTI ratio of 30.5%, shifting interest rate from 22.8% to 24.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 24.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-21",
+    "grade": "Grade A",
+    "loan_amount": 11000,
+    "fico_score": 790,
+    "dti": 9.8,
+    "annual_inc": 105000,
+    "lc_rate": 6.8,
+    "alt_rate": 7.9,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 6.1,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 7.1,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-21.\nFICO Score: 790, Debt-to-Income: 9.8%, Income: $105,000.\nOriginal LendingClub rate was 6.8% resulting in outcome 'Fully Paid'.\nUnder alternative rate 7.9% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 790 and DTI ratio of 9.8%, shifting interest rate from 6.8% to 7.9% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 7.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 790 and DTI ratio of 9.8%, shifting interest rate from 6.8% to 7.9% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 7.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 790 and DTI ratio of 9.8%, shifting interest rate from 6.8% to 7.9% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 7.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-22",
+    "grade": "Grade B",
+    "loan_amount": 15500,
+    "fico_score": 720,
+    "dti": 17.1,
+    "annual_inc": 76000,
+    "lc_rate": 10.8,
+    "alt_rate": 9.9,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 9.5,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 8.7,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-22.\nFICO Score: 720, Debt-to-Income: 17.1%, Income: $76,000.\nOriginal LendingClub rate was 10.8% resulting in outcome 'Fully Paid'.\nUnder alternative rate 9.9% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 720 and DTI ratio of 17.1%, shifting interest rate from 10.8% to 9.9% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 720 and DTI ratio of 17.1%, shifting interest rate from 10.8% to 9.9% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 720 and DTI ratio of 17.1%, shifting interest rate from 10.8% to 9.9% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-23",
+    "grade": "Grade C",
+    "loan_amount": 17500,
+    "fico_score": 692,
+    "dti": 20.8,
+    "annual_inc": 67000,
+    "lc_rate": 14.5,
+    "alt_rate": 16.1,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 12.8,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 14.2,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-23.\nFICO Score: 692, Debt-to-Income: 20.8%, Income: $67,000.\nOriginal LendingClub rate was 14.5% resulting in outcome 'Fully Paid'.\nUnder alternative rate 16.1% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 692 and DTI ratio of 20.8%, shifting interest rate from 14.5% to 16.1% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 692 and DTI ratio of 20.8%, shifting interest rate from 14.5% to 16.1% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 692 and DTI ratio of 20.8%, shifting interest rate from 14.5% to 16.1% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-24",
+    "grade": "Grade D",
+    "loan_amount": 26000,
+    "fico_score": 672,
+    "dti": 26.9,
+    "annual_inc": 61000,
+    "lc_rate": 18.2,
+    "alt_rate": 15.8,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -42.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -35.6,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-24.\nFICO Score: 672, Debt-to-Income: 26.9%, Income: $61,000.\nOriginal LendingClub rate was 18.2% resulting in outcome 'Charged Off'.\nUnder alternative rate 15.8% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 672 and DTI ratio of 26.9%, shifting interest rate from 18.2% to 15.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 672 and DTI ratio of 26.9%, shifting interest rate from 18.2% to 15.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 672 and DTI ratio of 26.9%, shifting interest rate from 18.2% to 15.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-25",
+    "grade": "Grade E",
+    "loan_amount": 34000,
+    "fico_score": 661,
+    "dti": 33.2,
+    "annual_inc": 72000,
+    "lc_rate": 24.8,
+    "alt_rate": 26.2,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -71.5,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -76.0,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-25.\nFICO Score: 661, Debt-to-Income: 33.2%, Income: $72,000.\nOriginal LendingClub rate was 24.8% resulting in outcome 'Charged Off'.\nUnder alternative rate 26.2% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 661 and DTI ratio of 33.2%, shifting interest rate from 24.8% to 26.2% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 26.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 661 and DTI ratio of 33.2%, shifting interest rate from 24.8% to 26.2% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 26.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 661 and DTI ratio of 33.2%, shifting interest rate from 24.8% to 26.2% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 26.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-26",
+    "grade": "Grade A",
+    "loan_amount": 9500,
+    "fico_score": 775,
+    "dti": 10.5,
+    "annual_inc": 89000,
+    "lc_rate": 7.0,
+    "alt_rate": 6.1,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 6.3,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 5.5,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-26.\nFICO Score: 775, Debt-to-Income: 10.5%, Income: $89,000.\nOriginal LendingClub rate was 7.0% resulting in outcome 'Fully Paid'.\nUnder alternative rate 6.1% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 775 and DTI ratio of 10.5%, shifting interest rate from 7.0% to 6.1% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 775 and DTI ratio of 10.5%, shifting interest rate from 7.0% to 6.1% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 775 and DTI ratio of 10.5%, shifting interest rate from 7.0% to 6.1% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-27",
+    "grade": "Grade B",
+    "loan_amount": 13500,
+    "fico_score": 718,
+    "dti": 15.0,
+    "annual_inc": 81000,
+    "lc_rate": 10.3,
+    "alt_rate": 12.0,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 9.1,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 10.6,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-27.\nFICO Score: 718, Debt-to-Income: 15.0%, Income: $81,000.\nOriginal LendingClub rate was 10.3% resulting in outcome 'Fully Paid'.\nUnder alternative rate 12.0% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 718 and DTI ratio of 15.0%, shifting interest rate from 10.3% to 12.0% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 718 and DTI ratio of 15.0%, shifting interest rate from 10.3% to 12.0% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 718 and DTI ratio of 15.0%, shifting interest rate from 10.3% to 12.0% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-28",
+    "grade": "Grade C",
+    "loan_amount": 21000,
+    "fico_score": 685,
+    "dti": 23.0,
+    "annual_inc": 64000,
+    "lc_rate": 14.7,
+    "alt_rate": 13.2,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -25.4,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -20.1,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-28.\nFICO Score: 685, Debt-to-Income: 23.0%, Income: $64,000.\nOriginal LendingClub rate was 14.7% resulting in outcome 'Charged Off'.\nUnder alternative rate 13.2% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 685 and DTI ratio of 23.0%, shifting interest rate from 14.7% to 13.2% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 13.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 685 and DTI ratio of 23.0%, shifting interest rate from 14.7% to 13.2% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 13.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 685 and DTI ratio of 23.0%, shifting interest rate from 14.7% to 13.2% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 13.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-29",
+    "grade": "Grade D",
+    "loan_amount": 27000,
+    "fico_score": 669,
+    "dti": 28.0,
+    "annual_inc": 58000,
+    "lc_rate": 18.6,
+    "alt_rate": 20.2,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -53.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -58.5,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-29.\nFICO Score: 669, Debt-to-Income: 28.0%, Income: $58,000.\nOriginal LendingClub rate was 18.6% resulting in outcome 'Charged Off'.\nUnder alternative rate 20.2% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 669 and DTI ratio of 28.0%, shifting interest rate from 18.6% to 20.2% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 669 and DTI ratio of 28.0%, shifting interest rate from 18.6% to 20.2% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 669 and DTI ratio of 28.0%, shifting interest rate from 18.6% to 20.2% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-30",
+    "grade": "Grade E",
+    "loan_amount": 31000,
+    "fico_score": 664,
+    "dti": 31.8,
+    "annual_inc": 74000,
+    "lc_rate": 23.1,
+    "alt_rate": 21.0,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -48.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -41.2,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-30.\nFICO Score: 664, Debt-to-Income: 31.8%, Income: $74,000.\nOriginal LendingClub rate was 23.1% resulting in outcome 'Charged Off'.\nUnder alternative rate 21.0% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 664 and DTI ratio of 31.8%, shifting interest rate from 23.1% to 21.0% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 21.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 664 and DTI ratio of 31.8%, shifting interest rate from 23.1% to 21.0% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 21.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 664 and DTI ratio of 31.8%, shifting interest rate from 23.1% to 21.0% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 21.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-31",
+    "grade": "Grade A",
+    "loan_amount": 7500,
+    "fico_score": 810,
+    "dti": 7.5,
+    "annual_inc": 135000,
+    "lc_rate": 5.5,
+    "alt_rate": 6.8,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 4.9,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 6.1,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-31.\nFICO Score: 810, Debt-to-Income: 7.5%, Income: $135,000.\nOriginal LendingClub rate was 5.5% resulting in outcome 'Fully Paid'.\nUnder alternative rate 6.8% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 810 and DTI ratio of 7.5%, shifting interest rate from 5.5% to 6.8% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 810 and DTI ratio of 7.5%, shifting interest rate from 5.5% to 6.8% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 810 and DTI ratio of 7.5%, shifting interest rate from 5.5% to 6.8% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-32",
+    "grade": "Grade B",
+    "loan_amount": 17000,
+    "fico_score": 722,
+    "dti": 16.0,
+    "annual_inc": 79000,
+    "lc_rate": 10.6,
+    "alt_rate": 9.5,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 9.3,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 8.3,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-32.\nFICO Score: 722, Debt-to-Income: 16.0%, Income: $79,000.\nOriginal LendingClub rate was 10.6% resulting in outcome 'Fully Paid'.\nUnder alternative rate 9.5% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 722 and DTI ratio of 16.0%, shifting interest rate from 10.6% to 9.5% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 722 and DTI ratio of 16.0%, shifting interest rate from 10.6% to 9.5% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 722 and DTI ratio of 16.0%, shifting interest rate from 10.6% to 9.5% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-33",
+    "grade": "Grade C",
+    "loan_amount": 18500,
+    "fico_score": 691,
+    "dti": 21.5,
+    "annual_inc": 66000,
+    "lc_rate": 14.1,
+    "alt_rate": 15.8,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 12.4,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 13.9,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-33.\nFICO Score: 691, Debt-to-Income: 21.5%, Income: $66,000.\nOriginal LendingClub rate was 14.1% resulting in outcome 'Fully Paid'.\nUnder alternative rate 15.8% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 691 and DTI ratio of 21.5%, shifting interest rate from 14.1% to 15.8% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 691 and DTI ratio of 21.5%, shifting interest rate from 14.1% to 15.8% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 691 and DTI ratio of 21.5%, shifting interest rate from 14.1% to 15.8% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-34",
+    "grade": "Grade D",
+    "loan_amount": 23500,
+    "fico_score": 671,
+    "dti": 27.2,
+    "annual_inc": 60000,
+    "lc_rate": 18.0,
+    "alt_rate": 16.1,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -38.5,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -32.0,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-34.\nFICO Score: 671, Debt-to-Income: 27.2%, Income: $60,000.\nOriginal LendingClub rate was 18.0% resulting in outcome 'Charged Off'.\nUnder alternative rate 16.1% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 671 and DTI ratio of 27.2%, shifting interest rate from 18.0% to 16.1% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 671 and DTI ratio of 27.2%, shifting interest rate from 18.0% to 16.1% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 671 and DTI ratio of 27.2%, shifting interest rate from 18.0% to 16.1% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 16.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-35",
+    "grade": "Grade E",
+    "loan_amount": 33000,
+    "fico_score": 663,
+    "dti": 32.0,
+    "annual_inc": 70000,
+    "lc_rate": 23.9,
+    "alt_rate": 25.5,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -66.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -71.0,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-35.\nFICO Score: 663, Debt-to-Income: 32.0%, Income: $70,000.\nOriginal LendingClub rate was 23.9% resulting in outcome 'Charged Off'.\nUnder alternative rate 25.5% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 663 and DTI ratio of 32.0%, shifting interest rate from 23.9% to 25.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 25.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 663 and DTI ratio of 32.0%, shifting interest rate from 23.9% to 25.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 25.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 663 and DTI ratio of 32.0%, shifting interest rate from 23.9% to 25.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 25.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-36",
+    "grade": "Grade A",
+    "loan_amount": 10500,
+    "fico_score": 760,
+    "dti": 11.0,
+    "annual_inc": 91000,
+    "lc_rate": 7.4,
+    "alt_rate": 6.4,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 6.7,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 5.7,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-36.\nFICO Score: 760, Debt-to-Income: 11.0%, Income: $91,000.\nOriginal LendingClub rate was 7.4% resulting in outcome 'Fully Paid'.\nUnder alternative rate 6.4% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 760 and DTI ratio of 11.0%, shifting interest rate from 7.4% to 6.4% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.4% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 760 and DTI ratio of 11.0%, shifting interest rate from 7.4% to 6.4% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.4% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 760 and DTI ratio of 11.0%, shifting interest rate from 7.4% to 6.4% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 6.4% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-37",
+    "grade": "Grade B",
+    "loan_amount": 14500,
+    "fico_score": 728,
+    "dti": 14.8,
+    "annual_inc": 85000,
+    "lc_rate": 10.2,
+    "alt_rate": 11.9,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 9.0,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 10.5,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-37.\nFICO Score: 728, Debt-to-Income: 14.8%, Income: $85,000.\nOriginal LendingClub rate was 10.2% resulting in outcome 'Fully Paid'.\nUnder alternative rate 11.9% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 728 and DTI ratio of 14.8%, shifting interest rate from 10.2% to 11.9% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 11.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 728 and DTI ratio of 14.8%, shifting interest rate from 10.2% to 11.9% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 11.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 728 and DTI ratio of 14.8%, shifting interest rate from 10.2% to 11.9% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 11.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-38",
+    "grade": "Grade C",
+    "loan_amount": 19500,
+    "fico_score": 689,
+    "dti": 22.8,
+    "annual_inc": 63000,
+    "lc_rate": 14.8,
+    "alt_rate": 13.1,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -29.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -23.5,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-38.\nFICO Score: 689, Debt-to-Income: 22.8%, Income: $63,000.\nOriginal LendingClub rate was 14.8% resulting in outcome 'Charged Off'.\nUnder alternative rate 13.1% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 689 and DTI ratio of 22.8%, shifting interest rate from 14.8% to 13.1% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 13.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 689 and DTI ratio of 22.8%, shifting interest rate from 14.8% to 13.1% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 13.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 689 and DTI ratio of 22.8%, shifting interest rate from 14.8% to 13.1% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 13.1% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-39",
+    "grade": "Grade D",
+    "loan_amount": 25500,
+    "fico_score": 667,
+    "dti": 28.9,
+    "annual_inc": 57000,
+    "lc_rate": 18.8,
+    "alt_rate": 20.5,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -59.5,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -65.0,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-39.\nFICO Score: 667, Debt-to-Income: 28.9%, Income: $57,000.\nOriginal LendingClub rate was 18.8% resulting in outcome 'Charged Off'.\nUnder alternative rate 20.5% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 667 and DTI ratio of 28.9%, shifting interest rate from 18.8% to 20.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 667 and DTI ratio of 28.9%, shifting interest rate from 18.8% to 20.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 667 and DTI ratio of 28.9%, shifting interest rate from 18.8% to 20.5% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-40",
+    "grade": "Grade E",
+    "loan_amount": 29000,
+    "fico_score": 666,
+    "dti": 30.0,
+    "annual_inc": 77000,
+    "lc_rate": 22.5,
+    "alt_rate": 19.8,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -41.5,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -34.8,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-40.\nFICO Score: 666, Debt-to-Income: 30.0%, Income: $77,000.\nOriginal LendingClub rate was 22.5% resulting in outcome 'Charged Off'.\nUnder alternative rate 19.8% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 666 and DTI ratio of 30.0%, shifting interest rate from 22.5% to 19.8% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 19.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 666 and DTI ratio of 30.0%, shifting interest rate from 22.5% to 19.8% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 19.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 666 and DTI ratio of 30.0%, shifting interest rate from 22.5% to 19.8% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 19.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-41",
+    "grade": "Grade A",
+    "loan_amount": 13000,
+    "fico_score": 785,
+    "dti": 9.5,
+    "annual_inc": 102000,
+    "lc_rate": 6.7,
+    "alt_rate": 8.0,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 6.0,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 7.2,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-41.\nFICO Score: 785, Debt-to-Income: 9.5%, Income: $102,000.\nOriginal LendingClub rate was 6.7% resulting in outcome 'Fully Paid'.\nUnder alternative rate 8.0% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 785 and DTI ratio of 9.5%, shifting interest rate from 6.7% to 8.0% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 8.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 785 and DTI ratio of 9.5%, shifting interest rate from 6.7% to 8.0% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 8.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 785 and DTI ratio of 9.5%, shifting interest rate from 6.7% to 8.0% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 8.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-42",
+    "grade": "Grade B",
+    "loan_amount": 16500,
+    "fico_score": 716,
+    "dti": 16.8,
+    "annual_inc": 80000,
+    "lc_rate": 10.7,
+    "alt_rate": 9.8,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 9.4,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 8.6,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-42.\nFICO Score: 716, Debt-to-Income: 16.8%, Income: $80,000.\nOriginal LendingClub rate was 10.7% resulting in outcome 'Fully Paid'.\nUnder alternative rate 9.8% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 716 and DTI ratio of 16.8%, shifting interest rate from 10.7% to 9.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 716 and DTI ratio of 16.8%, shifting interest rate from 10.7% to 9.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 716 and DTI ratio of 16.8%, shifting interest rate from 10.7% to 9.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 9.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-43",
+    "grade": "Grade C",
+    "loan_amount": 16000,
+    "fico_score": 694,
+    "dti": 20.0,
+    "annual_inc": 68000,
+    "lc_rate": 14.0,
+    "alt_rate": 15.6,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 12.3,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 13.8,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-43.\nFICO Score: 694, Debt-to-Income: 20.0%, Income: $68,000.\nOriginal LendingClub rate was 14.0% resulting in outcome 'Fully Paid'.\nUnder alternative rate 15.6% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 694 and DTI ratio of 20.0%, shifting interest rate from 14.0% to 15.6% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.6% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 694 and DTI ratio of 20.0%, shifting interest rate from 14.0% to 15.6% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.6% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 694 and DTI ratio of 20.0%, shifting interest rate from 14.0% to 15.6% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.6% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-44",
+    "grade": "Grade D",
+    "loan_amount": 26500,
+    "fico_score": 673,
+    "dti": 26.2,
+    "annual_inc": 63000,
+    "lc_rate": 17.9,
+    "alt_rate": 15.5,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -19.5,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -14.2,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-44.\nFICO Score: 673, Debt-to-Income: 26.2%, Income: $63,000.\nOriginal LendingClub rate was 17.9% resulting in outcome 'Charged Off'.\nUnder alternative rate 15.5% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 673 and DTI ratio of 26.2%, shifting interest rate from 17.9% to 15.5% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 673 and DTI ratio of 26.2%, shifting interest rate from 17.9% to 15.5% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 673 and DTI ratio of 26.2%, shifting interest rate from 17.9% to 15.5% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 15.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-45",
+    "grade": "Grade E",
+    "loan_amount": 35000,
+    "fico_score": 660,
+    "dti": 34.0,
+    "annual_inc": 70000,
+    "lc_rate": 24.9,
+    "alt_rate": 27.0,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -80.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -84.5,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-45.\nFICO Score: 660, Debt-to-Income: 34.0%, Income: $70,000.\nOriginal LendingClub rate was 24.9% resulting in outcome 'Charged Off'.\nUnder alternative rate 27.0% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 660 and DTI ratio of 34.0%, shifting interest rate from 24.9% to 27.0% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 27.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 660 and DTI ratio of 34.0%, shifting interest rate from 24.9% to 27.0% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 27.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 660 and DTI ratio of 34.0%, shifting interest rate from 24.9% to 27.0% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 27.0% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-46",
+    "grade": "Grade A",
+    "loan_amount": 6000,
+    "fico_score": 795,
+    "dti": 8.5,
+    "annual_inc": 115000,
+    "lc_rate": 6.1,
+    "alt_rate": 5.8,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Fully Paid",
+    "actual_roi": 5.4,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 5.0,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-46.\nFICO Score: 795, Debt-to-Income: 8.5%, Income: $115,000.\nOriginal LendingClub rate was 6.1% resulting in outcome 'Fully Paid'.\nUnder alternative rate 5.8% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 795 and DTI ratio of 8.5%, shifting interest rate from 6.1% to 5.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 5.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 795 and DTI ratio of 8.5%, shifting interest rate from 6.1% to 5.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 5.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 795 and DTI ratio of 8.5%, shifting interest rate from 6.1% to 5.8% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": true,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 5.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-47",
+    "grade": "Grade B",
+    "loan_amount": 12500,
+    "fico_score": 724,
+    "dti": 15.5,
+    "annual_inc": 83000,
+    "lc_rate": 10.4,
+    "alt_rate": 12.2,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Fully Paid",
+    "actual_roi": 9.2,
+    "ml_pred_status": "Fully Paid",
+    "ml_pred_roi": 10.8,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-47.\nFICO Score: 724, Debt-to-Income: 15.5%, Income: $83,000.\nOriginal LendingClub rate was 10.4% resulting in outcome 'Fully Paid'.\nUnder alternative rate 12.2% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 724 and DTI ratio of 15.5%, shifting interest rate from 10.4% to 12.2% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 724 and DTI ratio of 15.5%, shifting interest rate from 10.4% to 12.2% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 724 and DTI ratio of 15.5%, shifting interest rate from 10.4% to 12.2% (Rate Increase) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Fully Paid'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.2% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-48",
+    "grade": "Grade C",
+    "loan_amount": 20500,
+    "fico_score": 687,
+    "dti": 23.2,
+    "annual_inc": 65000,
+    "lc_rate": 14.6,
+    "alt_rate": 12.9,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -22.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -16.5,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-48.\nFICO Score: 687, Debt-to-Income: 23.2%, Income: $65,000.\nOriginal LendingClub rate was 14.6% resulting in outcome 'Charged Off'.\nUnder alternative rate 12.9% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Fully Paid' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 687 and DTI ratio of 23.2%, shifting interest rate from 14.6% to 12.9% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 687 and DTI ratio of 23.2%, shifting interest rate from 14.6% to 12.9% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 687 and DTI ratio of 23.2%, shifting interest rate from 14.6% to 12.9% (Rate Decrease) leads to a predicted status of 'Fully Paid'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Fully Paid",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 12.9% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-49",
+    "grade": "Grade D",
+    "loan_amount": 27500,
+    "fico_score": 670,
+    "dti": 27.5,
+    "annual_inc": 60000,
+    "lc_rate": 18.4,
+    "alt_rate": 20.8,
+    "rate_change_type": "Rate Increase",
+    "actual_status": "Charged Off",
+    "actual_roi": -49.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -54.0,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-49.\nFICO Score: 670, Debt-to-Income: 27.5%, Income: $60,000.\nOriginal LendingClub rate was 18.4% resulting in outcome 'Charged Off'.\nUnder alternative rate 20.8% (Rate Increase), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 670 and DTI ratio of 27.5%, shifting interest rate from 18.4% to 20.8% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 670 and DTI ratio of 27.5%, shifting interest rate from 18.4% to 20.8% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 670 and DTI ratio of 27.5%, shifting interest rate from 18.4% to 20.8% (Rate Increase) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": true,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.8% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  },
+  {
+    "id": "CF-50",
+    "grade": "Grade E",
+    "loan_amount": 30500,
+    "fico_score": 662,
+    "dti": 31.5,
+    "annual_inc": 75000,
+    "lc_rate": 23.0,
+    "alt_rate": 20.5,
+    "rate_change_type": "Rate Decrease",
+    "actual_status": "Charged Off",
+    "actual_roi": -45.0,
+    "ml_pred_status": "Charged Off",
+    "ml_pred_roi": -38.0,
+    "evaluations": {
+      "DeepSeek-R1 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": "Analyzing borrower credit profile for scenario CF-50.\nFICO Score: 662, Debt-to-Income: 31.5%, Income: $75,000.\nOriginal LendingClub rate was 23.0% resulting in outcome 'Charged Off'.\nUnder alternative rate 20.5% (Rate Decrease), checking Rule 1 and Rule 2 constraints.\nRisk Assessment Panel Consensus: Outcome is predicted as 'Charged Off' with calibrated ROI factor.",
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 662 and DTI ratio of 31.5%, shifting interest rate from 23.0% to 20.5% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Qwen 2.5 (7B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 662 and DTI ratio of 31.5%, shifting interest rate from 23.0% to 20.5% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      },
+      "Gemma 3 (1B)": {
+        "tot_consensus": {
+          "latency": 0.45,
+          "thought": null,
+          "dialogue": "Panel Consensus (4 Risk Experts): Based on borrower FICO score of 662 and DTI ratio of 31.5%, shifting interest rate from 23.0% to 20.5% (Rate Decrease) leads to a predicted status of 'Charged Off'. ML Mixture Cure benchmark predicts 'Charged Off'. The panel evaluated credit risk factors and confirmed logically valid counterfactual outcome.",
+          "pred_status": "Charged Off",
+          "logical_rules": {
+            "rule1_applies": false,
+            "rule1_holds": true,
+            "rule2_applies": false,
+            "rule2_holds": true,
+            "is_logically_valid": true
+          }
+        },
+        "basic_borrower": {
+          "dialogue": "As the borrower, I anticipate fulfilling loan payments under 20.5% interest rate.",
+          "pred_status": "Fully Paid"
+        }
+      }
+    }
+  }
+]
